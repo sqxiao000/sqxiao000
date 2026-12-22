@@ -1,7 +1,5 @@
 ## Hi there ☆ I'm Stella!
 
-Mathematical Finance student at the University of Waterloo, passionate about trading, turning data into results, stochastic probability, and quantitative finance. I like digging into complex problems and being creative.
-
 ## About Me 💬
 * Bachelor of Mathematics in Mathematical Finance & Computational Math, Minor in Statistics
 * Experience: Sales & Trading, Quantitative Developement, Risk Management, Fixed Income, FX, ETFs
