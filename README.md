@@ -3,16 +3,14 @@
 Mathematical Finance student at the University of Waterloo, passionate about trading, turning data into results, stochastic probability, and quantitative finance. I like digging into complex problems and being creative.
 
 ## About Me 💬
-* Bachelor of Mathematics in Mathematical Finance, Computational Math + Statistics Minor
-* Experience: Sales & Trading, Quant Developement, Risk Management, Fixed Income, Equities and ETFs
+* Bachelor of Mathematics in Mathematical Finance & Computational Math, Minor in Statistics
+* Experience: Sales & Trading, Quantitative Developement, Risk Management, Fixed Income, FX, ETFs
 * Skills: Python, SQL, R, MATLAB, C, Rust
-* Interests: Stochastic Probability, Game Theory, Algorithmic Trading, Quantitative Research, Machine Learning
+* Interests: Stochastic Probability, Game Theory, Quantitative applications in Financial Markets
 
 ## Projects 🔭
 * [Sudoku and Algebraic Geometry: A cool application of Gröbner bases](https://hackmd.io/@dJWrUsLbRF-fSS24QYBM1A/SkNlrgdt0)
-* Probability Market Making Game in Rust
-* Bayesian Classifier for Traditional Chinese Clothing Classification by Dynasty
-* Options Stochastic Volatility: Black-Scholes vs Heston
+* Rust Market Making Game
 
 ## 
 feel free to reach out with any ideas or questions at sq2xiao@uwaterloo.ca!
